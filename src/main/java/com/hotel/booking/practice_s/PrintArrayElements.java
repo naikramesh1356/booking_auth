@@ -1,0 +1,36 @@
+package com.hotel.booking.practice_s;
+
+import java.util.Scanner;
+
+import java.util.Scanner;
+
+public class PrintArrayElements {
+
+    void solve(int[] arr) {
+
+        for (int i = 0; i < arr.length; i++) {
+            System.out.println(arr[i]);
+        }
+    }
+
+    public static void main(String[] args) {
+
+        Scanner scn = new Scanner(System.in);
+
+        System.out.println("Enter array size:");
+
+        int size = scn.nextInt();
+
+        int[] arr = new int[size];
+
+        System.out.println("Enter array elements:");
+
+        for (int i = 0; i < size; i++) {
+            arr[i] = scn.nextInt();
+        }
+
+        PrintArrayElements p = new PrintArrayElements();
+
+        p.solve(arr);
+    }
+}

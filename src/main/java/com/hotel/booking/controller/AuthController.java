@@ -3,9 +3,9 @@ package com.hotel.booking.controller;
 
 import com.hotel.booking.dto.AuthRequest;
 import com.hotel.booking.dto.AuthResponse;
-import com.hotel.booking.entity.User;
+
 import com.hotel.booking.security.JwtUtil;
-import com.hotel.booking.service.UserService;
+
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.web.bind.annotation.*;
@@ -38,14 +38,3 @@ public class AuthController {
     }
 }
 
-    //Before authentication code written
-//    private final UserService service;
-//
-//    public AuthController(UserService service){
-//        this.service = service;
-//    }
-//    @PostMapping("/register")
-//    public User register(@PathVariable User user){
-//        return service.register(user);
-//    }
-}
